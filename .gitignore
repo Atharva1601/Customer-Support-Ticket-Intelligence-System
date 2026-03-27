@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+.venv/
+env/
+
+# Data
+data/
+*.csv
+*.pkl
+
+# Models
+*.pt
+*.bin
+*.safetensors
+*.pth
+
+# Training outputs
+results/
+checkpoints/
+
+# Logs
+logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+app/models/artifacts/
