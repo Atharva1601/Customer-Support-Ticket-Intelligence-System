@@ -15,6 +15,10 @@ routing - 😐 Lack of empathy in replies
 
 ------------------------------------------------------------------------
 
+
+https://github.com/user-attachments/assets/f390307b-afc5-481d-9ad3-eed18ff48a46
+
+
 ## 💡 Solution
 
 This system: - 🧠 Classifies tickets (DistilBERT) - ⚡ Assigns priority
